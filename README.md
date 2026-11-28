@@ -25,7 +25,7 @@ PostgreSQL のクエリチューニングを、推測ではなく測定で確か
 Kafka MSA 命題7件を、数値つきで残しています。
 途中、自分の測定値が100倍以上ずれていたことに気づいて訂正しました。
 
-**[kafka](https://github.com/ruke79/kafka)**
+**[messaging-lab](https://github.com/ruke79/messaging-lab)**
 RabbitMQ の注文パイプラインを Go（producer）・Kotlin / C#（consumer）で
 実装し、Kafka との違いを実測したラボ。outbox、publisher confirm、
 リトライ梯子、quorum キュー、ストリーム。
