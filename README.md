@@ -40,7 +40,7 @@ WebAuthn、CSP、セッション管理など。
 
 ### 書いたもの
 
-**[Zenn](https://zenn.dev/aidevanduse)**
+**[Zenn](https://zenn.dev/ruke79)**
 測って分かったことを記事にしています。
 いまのところ PostgreSQL のバインドパラメータ上限、
 キャッシュの同時期限切れ、GC の停止あたり。
