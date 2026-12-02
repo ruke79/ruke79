@@ -45,6 +45,9 @@ WebAuthn、CSP、セッション管理など。
 PostgreSQL のバインドパラメータ上限、Cloudflare のキャッシュルール、
 100 倍ずれていた自分の計測、Bulkhead と GC、JDK 17 と 21。
 
+**[Qiita](https://qiita.com/AiDevAndUse)**
+同じ記事を転載しています（初出は Zenn）。
+
 ---
 
 ### よく使うもの
