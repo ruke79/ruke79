@@ -46,7 +46,7 @@ PostgreSQL のバインドパラメータ上限、Cloudflare のキャッシュ�
 100 倍ずれていた自分の計測、Bulkhead と GC、JDK 17 と 21。
 
 **[Qiita](https://qiita.com/AiDevAndUse)**
-同じ記事を転載しています（初出は Zenn）。
+同じ記事を両方に出しています。
 
 ---
 
