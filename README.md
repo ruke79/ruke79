@@ -10,6 +10,7 @@
 
  開発者として測った結果を根拠にすることを重要にしているので、未検証したことは徹底的に記録に残しています。
 
+Based in Tokyo. I feel I can deliver the most value right at the intersection of Backend Engineering and SRE. Lately, I spend less time just building features and more time focusing on observability—how we detect failures—and resilience, ensuring we can recover safely. As a developer, I prioritize data-driven decisions backed by concrete metrics. Outside of work, I enjoy exploring and experimenting with various ideas using ACM resources and AI.
 ---
 
 ### 公開しているもの
