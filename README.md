@@ -27,6 +27,15 @@ PostgreSQL のクエリチューニングを、推測ではなく測定で確か
 Kafka MSA 命題7件を、数値つきで残しています。
 途中、自分の測定値が100倍以上ずれていたことに気づいて訂正しました。
 
+**[db-lab](https://github.com/ruke79/db-lab)**
+一つの表を分けるところから、アプリケーションレベルのシャーディングまでを
+ローカルの機械だけで実装した五つのラボ。`customer_id` の一貫性ハッシュで
+4 台の MySQL へ振り分ける実装を Spring Boot・FastAPI・Express の三つで書き、
+無停止リシャーディング・グローバル二次索引・障害注入まで。
+分散 PostgreSQL（Citus）と並べて「アプリに分散させる」と「DB にやらせる」を比べています。
+パーティションのプルーニングが索引の代わりにならないこと（2,000 万行で
+0.2 ms 対 52.5 ms）が数字で出たのが、いちばん効いた発見でした。
+
 **[messaging-lab](https://github.com/ruke79/messaging-lab)**
 RabbitMQ の注文パイプラインを Go（producer）・Kotlin / C#（consumer）で
 実装し、Kafka との違いを実測したラボ。outbox、publisher confirm、
