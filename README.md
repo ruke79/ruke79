@@ -49,6 +49,43 @@ WebAuthn、CSP、セッション管理など。
 
 ---
 
+**ecommerce-msa-portfolio**
+*   End-to-end development (design to production) of a 13-service 
+e-commerce microservices architecture.
+*   Implemented Outbox/Saga patterns, SLOs/Error Budgets, 
+zero-downtime schema migrations, and automated rollbacks.
+
+**sql-tuning-lab**
+*   Empirical PostgreSQL query tuning lab based on measurement 
+rather than intuition.
+*   Verified 51 propositions (Spring, JPA, Concurrency, JVM, DB) 
+and 7 Kafka MSA propositions with quantitative data.
+
+**db-lab**
+*   Implemented five labs covering the spectrum from table 
+partitioning to application-level sharding on local hardware.
+*   Developed consistent hashing for 4 MySQL nodes using Spring 
+Boot, FastAPI, and Express; implemented re-sharding, global 
+secondary indexes, and fault injection.
+*   Compared application-level sharding vs. distributed DBs 
+(Citus), proving that partition pruning is not a substitute for 
+indexing (0.2ms vs 52.5ms at 20M rows).
+
+**messaging-lab**
+*   Compared RabbitMQ and Kafka performance using a Go/Kotlin/C# 
+order pipeline.
+*   Tested Outbox pattern, publisher confirms, retry ladders, and 
+quorum queues.
+*   Debugged a silent delivery failure by implementing 
+client-side connection event monitoring.
+
+**web-security-lab**
+*   Implemented both attack and defense scenarios for web 
+vulnerabilities, including WebAuthn, CSP, and session management.
+
+---
+
+
 ### 書いたもの
 
 **[Zenn](https://zenn.dev/ruke79)**
