@@ -1,5 +1,10 @@
 ## ユン・サンヨン (Yun Sangyong)
 
+> **動いているシステムが壊れたときに、原因を数字で特定して、安全に直せます。**
+> EC のマイクロサービス 13 本を一人で本番運用し、8 時間の混在負荷での
+> 失敗率を **2.94% → 0.0003%** にしました。六週間で主要な修正 11 件。
+> 直した過程も、測り方を間違えた過程も、技術記事 18 本として公開しています。
+
 東京在住。個人で EC のマイクロサービスを設計・構築し、
 小規模ながら本番として運用しています。
 
@@ -17,17 +22,27 @@ Based in Tokyo. I feel I can deliver the most value right at the intersection of
 ### 公開しているもの
 
 **[ecommerce-msa-portfolio](https://github.com/ruke79/ecommerce-msa-portfolio)**
+> **注文が落ちる・障害に気づけない・戻せない** — その三つを潰した記録です。
+> 8 時間の混在負荷で失敗率 2.94% → 0.0003%。読み取りの上限は 914 req/s まで実測。
+
 13サービスの EC マイクロサービス。設計から本番運用まで一人で。
 Outbox パターン / Saga / SLO とエラーバジェット / 無停止スキーマ変更 /
 自動切り戻しを含むデプロイ。小規模ながら実際に動いています。
 
 **[sql-tuning-lab](https://github.com/ruke79/sql-tuning-lab)**
+> **「速くなりました」と言える根拠を持つため**のラボです。
+> 勘で直すと、直ったのかどうかが誰にも分かりません。
+
 PostgreSQL のクエリチューニングを、推測ではなく測定で確かめたラボ。
 命題51件の実行検証（Spring 7 · JPA 7 · 並行処理 5 · JVM 7 · DB 25）と
 Kafka MSA 命題7件を、数値つきで残しています。
 途中、自分の測定値が100倍以上ずれていたことに気づいて訂正しました。
 
 **[db-lab](https://github.com/ruke79/db-lab)**
+> **データが増えたとき、DB をどう分けるか** — その判断を測って決めるためのラボです。
+> 「分ければ速くなる」は成り立たないことが数字で出ました（2,000 万行で 0.2ms 対 52.5ms）。
+> 増やさなくていいものを増やさない判断に使えます。
+
 一つの表を分けるところから、アプリケーションレベルのシャーディングまでを
 ローカルの機械だけで実装した五つのラボ。`customer_id` の一貫性ハッシュで
 4 台の MySQL へ振り分ける実装を Spring Boot・FastAPI・Express の三つで書き、
@@ -37,6 +52,9 @@ Kafka MSA 命題7件を、数値つきで残しています。
 0.2 ms 対 52.5 ms）が数字で出たのが、いちばん効いた発見でした。
 
 **[messaging-lab](https://github.com/ruke79/messaging-lab)**
+> **エラーが一行も出ないまま、注文が届かなくなる** — その種の障害を
+> 気づける形にするためのラボです。気づけない障害がいちばん高くつきます。
+
 RabbitMQ の注文パイプラインを Go（producer）・Kotlin / C#（consumer）で
 実装し、Kafka との違いを実測したラボ。outbox、publisher confirm、
 リトライ梯子、quorum キュー、ストリーム。
@@ -44,10 +62,18 @@ RabbitMQ の注文パイプラインを Go（producer）・Kotlin / C#（consume
 接続イベントを計測して原因を特定しました。
 
 **[web-security-lab](https://github.com/ruke79/web-security-lab)**
+> **「知っている」と「再現できる」は違います。** レビューで実際に止められるように、
+> 脆弱性を自分で再現してから対策を書いています。
+> 脆弱性シナリオ 17 件（再現手順・根本原因・対策、OWASP マッピング済み）。
+
 Web の脆弱性を、攻撃側と防御側の両方から実装して確認したラボ。
 WebAuthn、CSP、セッション管理など。
 
 ---
+
+> **What I do:** I find out *why* a running system broke, with numbers, and fix it safely.
+> I run a 13-service e-commerce system in production by myself; an 8-hour mixed load
+> went from a **2.94% failure rate to 0.0003%**.
 
 **ecommerce-msa-portfolio**
 *   End-to-end development (design to production) of a 13-service 
