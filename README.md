@@ -38,12 +38,17 @@ PostgreSQL のクエリチューニングを、推測ではなく測定で確か
 Kafka MSA 命題7件を、数値つきで残しています。
 途中、自分の測定値が100倍以上ずれていたことに気づいて訂正しました。
 
-あわせて、**業種ごとの業務構造を整理した設計ドキュメント 12 本**も置いています。
-日本の銀行 勘定系（預金・内国為替）、製造業（自動車部品組立・多品種少量）、
-小売・卸売 販売管理の三業種について、アクターとユースケース仕様（業務ルールを含む）、
-ドメインクラス図とテーブルへのマッピング、シーケンス図・状態遷移図を、
-**図 48 点**とともに日本語でまとめたものです。
-公開情報から何を根拠にし、どこからが設計案かを各文書の冒頭で分けて書いています。
+**[domain-analysis](https://github.com/ruke79/domain-analysis)**
+> **日本の業務システムが実際に備えている構造**を、公開情報から逆算して整理した設計ドキュメントです。
+> 教科書的な「Account / Transaction」では、実際の業務は一つも回りません。
+
+銀行 勘定系（預金・内国為替）、製造業（自動車部品組立・多品種少量）、
+小売・卸売 販売管理の三業種。各業種について、アクターとユースケース仕様（業務ルールを含む）、
+ドメインクラス図とテーブルへのマッピング、シーケンス図・状態遷移図。
+設計ドキュメント 12 本・図 48 点、すべて日本語です。
+根拠は全銀システムなどの業界インフラ、法令で義務付けられている機能、財務諸表の勘定科目、
+公開された障害報告書。**どこまでが公開情報で、どこからが自分の設計案か**を
+各文書の冒頭で分けて書いています。
 
 **[db-lab](https://github.com/ruke79/db-lab)**
 > **データが増えたとき、DB をどう分けるか** — その判断を測って決めるためのラボです。
@@ -93,9 +98,15 @@ zero-downtime schema migrations, and automated rollbacks.
 rather than intuition.
 *   Verified 51 propositions (Spring, JPA, Concurrency, JVM, DB) 
 and 7 Kafka MSA propositions with quantitative data.
-*   12 domain analysis documents (Japanese banking core, 
-manufacturing, retail/wholesale) with use case specifications, 
-domain class diagrams and process diagrams — 48 figures.
+
+**domain-analysis**
+*   Design documents reconstructing how Japanese business systems are 
+actually built, derived from public sources.
+*   Three industries — banking core, manufacturing, retail/wholesale — 
+with use case specifications including business rules, domain class 
+diagrams mapped to tables, and sequence and state transition diagrams.
+*   12 documents, 48 figures, in Japanese. Each separates public 
+evidence from the author's design proposal.
 
 **db-lab**
 *   Implemented five labs covering the spectrum from table 
@@ -120,7 +131,6 @@ client-side connection event monitoring.
 vulnerabilities, including WebAuthn, CSP, and session management.
 
 ---
-
 
 ### 書いたもの
 
