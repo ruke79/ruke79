@@ -29,6 +29,17 @@ Based in Tokyo. I feel I can deliver the most value right at the intersection of
 Outbox パターン / Saga / SLO とエラーバジェット / 無停止スキーマ変更 /
 自動切り戻しを含むデプロイ。小規模ながら実際に動いています。
 
+**[ai-dev-lab](https://github.com/ruke79/ai-dev-lab)**
+> **AI に任せる範囲を、コードで区切る** — AI を業務に組み込むときに、
+> 間違えても権限の外へ出さず、止まっても業務を続けられる形を確かめるラボです。
+
+自分で書いた設計ドキュメント（domain-analysis）と、その設計どおりに作ったデータベースに
+質問して、引用付きで答える RAG（Python / FastAPI · PostgreSQL + pgvector）。
+LLM には SQL を書かせず、決められた照会から選ばせるだけにしています。
+閲覧権限は検索の SQL で絞り、通報の審査は AI が提案して人が判定します。
+LLM や埋め込みサーバーが落ちたときは、キーワード検索と関連文書だけで答えます。
+テスト 47 件。実際の LLM と埋め込みモデルでの回答品質は**まだ測っていません**。
+
 **[sql-tuning-lab](https://github.com/ruke79/sql-tuning-lab)**
 > **「速くなりました」と言える根拠を持つため**のラボです。
 > 勘で直すと、直ったのかどうかが誰にも分かりません。
@@ -92,6 +103,17 @@ WebAuthn、CSP、セッション管理など。
 e-commerce microservices architecture.
 *   Implemented Outbox/Saga patterns, SLOs/Error Budgets, 
 zero-downtime schema migrations, and automated rollbacks.
+
+**ai-dev-lab**
+*   Python/FastAPI RAG over my own design documents and a domain 
+database built from them (PostgreSQL + pgvector), answering with 
+citations.
+*   The LLM never writes SQL: it only picks from a fixed list of 
+queries. Access rights are enforced in the search SQL, and AI only 
+proposes in report reviews; a person decides.
+*   Falls back to keyword search and related documents when the LLM or 
+embedding server is down. Answer quality with real models is not 
+measured yet.
 
 **sql-tuning-lab**
 *   Empirical PostgreSQL query tuning lab based on measurement 
