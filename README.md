@@ -38,6 +38,13 @@ PostgreSQL のクエリチューニングを、推測ではなく測定で確か
 Kafka MSA 命題7件を、数値つきで残しています。
 途中、自分の測定値が100倍以上ずれていたことに気づいて訂正しました。
 
+あわせて、**業種ごとの業務構造を整理した設計ドキュメント 12 本**も置いています。
+日本の銀行 勘定系（預金・内国為替）、製造業（自動車部品組立・多品種少量）、
+小売・卸売 販売管理の三業種について、アクターとユースケース仕様（業務ルールを含む）、
+ドメインクラス図とテーブルへのマッピング、シーケンス図・状態遷移図を、
+**図 48 点**とともに日本語でまとめたものです。
+公開情報から何を根拠にし、どこからが設計案かを各文書の冒頭で分けて書いています。
+
 **[db-lab](https://github.com/ruke79/db-lab)**
 > **データが増えたとき、DB をどう分けるか** — その判断を測って決めるためのラボです。
 > 「分ければ速くなる」は成り立たないことが数字で出ました（2,000 万行で 0.2ms 対 52.5ms）。
@@ -86,6 +93,9 @@ zero-downtime schema migrations, and automated rollbacks.
 rather than intuition.
 *   Verified 51 propositions (Spring, JPA, Concurrency, JVM, DB) 
 and 7 Kafka MSA propositions with quantitative data.
+*   12 domain analysis documents (Japanese banking core, 
+manufacturing, retail/wholesale) with use case specifications, 
+domain class diagrams and process diagrams — 48 figures.
 
 **db-lab**
 *   Implemented five labs covering the spectrum from table 
