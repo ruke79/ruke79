@@ -2,7 +2,7 @@
 
 > **動いているシステムが壊れたときに、原因を数字で特定して、安全に直せます。**
 > EC のマイクロサービス 13 本を一人で本番運用し、8 時間の混在負荷での
-> 失敗率を **2.94% → 0.0003%** にしました。六週間で主要な修正 11 件。
+> 失敗率を **最大 4.64% → 0.0003%** にしました。六週間で主要な修正 11 件。
 > 直した過程も、測り方を間違えた過程も、技術記事 18 本として公開しています。
 
 東京在住。個人で EC のマイクロサービスを設計・構築し、
@@ -23,7 +23,7 @@ Based in Tokyo. I feel I can deliver the most value right at the intersection of
 
 **[ecommerce-msa-portfolio](https://github.com/ruke79/ecommerce-msa-portfolio)**
 > **注文が落ちる・障害に気づけない・戻せない** — その三つを潰した記録です。
-> 8 時間の混在負荷で失敗率 2.94% → 0.0003%。読み取りの上限は 914 req/s まで実測。
+> 8 時間の混在負荷で失敗率 最大 4.64% → 0.0003%。読み取りの上限は 914 req/s まで実測。
 
 13サービスの EC マイクロサービス。設計から本番運用まで一人で。
 Outbox パターン / Saga / SLO とエラーバジェット / 無停止スキーマ変更 /
@@ -85,7 +85,7 @@ WebAuthn、CSP、セッション管理など。
 
 > **What I do:** I find out *why* a running system broke, with numbers, and fix it safely.
 > I run a 13-service e-commerce system in production by myself; an 8-hour mixed load
-> went from a **2.94% failure rate to 0.0003%**.
+> went from a **peak failure rate of 4.64% to 0.0003%**.
 
 **ecommerce-msa-portfolio**
 *   End-to-end development (design to production) of a 13-service 
