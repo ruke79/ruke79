@@ -19,6 +19,19 @@ Based in Tokyo. I feel I can deliver the most value right at the intersection of
 
 ---
 
+### 測定結果のまとめ
+
+四つのリポジトリ（ecommerce-msa-portfolio · sql-tuning-lab · messaging-lab · ai-dev-lab）で
+測った結果を、目的 → 仮説 → 実測 → 結果の順に一か所にまとめています。
+仮説と違った点とその原因、まだ測っていないことも書いています。
+
+→ **[measurements/](measurements/README.md)**
+
+Measured results from four repositories, collected in one place (in Japanese):
+purpose → hypothesis → measurement → result. → [measurements/](measurements/README.md)
+
+---
+
 ### 公開しているもの
 
 **[ecommerce-msa-portfolio](https://github.com/ruke79/ecommerce-msa-portfolio)**
