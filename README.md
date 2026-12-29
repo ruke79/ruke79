@@ -3,7 +3,7 @@
 > **動いているシステムが壊れたときに、原因を数字で特定して、安全に直せます。**
 > EC のマイクロサービス 13 本を一人で本番運用し、8 時間の混在負荷での
 > 失敗率を **最大 4.64% → 0.0003%** にしました。六週間で主要な修正 11 件。
-> 直した過程も、測り方を間違えた過程も、技術記事 20 本として公開しています。
+> 直した過程も、測り方を間違えた過程も、技術記事 20 本以上として公開しています。
 
 東京在住。個人で EC のマイクロサービスを設計・構築し、
 小規模ながら本番として運用しています。
@@ -40,7 +40,7 @@ LLM には SQL を書かせず、決められた照会から選ばせるだけ�
 LLM や埋め込みサーバーが落ちたときは、キーワード検索と関連文書だけで答えます。
 テスト 63 件。実際のモデル（bge-m3 · リランカー · gemma4:12b）でも測りました。
 文書の用語を避けて日常の言葉で聞いた 34 問で、検索の 1 位が正解だったのは
-テスト用の埋め込みで 7 問、実際のモデルで **27 問**。回答は 30 問が正解、残る 4 問は「見つからない」でした。
+テスト用の埋め込みで 7 問、実際のモデルで **27 問**。回答は 34 問中 30 問が正解でした。
 （質問は AI が作成、各条件 1 回の測定です。[記録](https://github.com/ruke79/ai-dev-lab/blob/main/experiments/02-real-models/README.md)）
 
 **[sql-tuning-lab](https://github.com/ruke79/sql-tuning-lab)**
@@ -192,9 +192,9 @@ React · Python
 |---|---|
 | 聞く | ビジネスレベル以上。会議や技術的な議論の内容を理解できます |
 | 読む | IT 関連の書籍・技術文書を、支障なく読めます |
-| 書く | 技術記事 20 本と設計ドキュメントを日本語で公開しています（表現の推敲には AI の助けを借りています） |
+| 書く | 技術記事 20 本以上と設計ドキュメントを日本語で公開しています（表現の推敲には AI の助けを借りています） |
 | 話す | ビジネス会話は可能です。とっさの受け答えと、使い慣れていない表現を、語学学校に通いながら改善しています |
 
 *Japanese: JLPT N1. Listening — business level or above. Reading — IT books and technical documents without difficulty.
-Writing — 20 published technical articles and design documents (wording polished with AI assistance).
+Writing — 20+ published technical articles and design documents (wording polished with AI assistance).
 Speaking — business conversation; working on spontaneous replies and less familiar expressions.*
