@@ -180,3 +180,16 @@ React · Python
 ### Language
 
 日本語 (JLPT N1) · 한국어 (母語) · English (reading)
+
+**日本語**
+
+| | 水準 |
+|---|---|
+| 聞く | ビジネスレベル以上。会議や技術的な議論の内容を理解できます |
+| 読む | IT 関連の書籍・技術文書を、支障なく読めます |
+| 書く | 技術記事 20 本と設計ドキュメントを日本語で公開しています（表現の推敲には AI の助けを借りています） |
+| 話す | ビジネス会話は可能です。とっさの受け答えでは言葉に詰まることがあり、語学学校に通いながら改善しています |
+
+*Japanese: JLPT N1. Listening — business level or above. Reading — IT books and technical documents without difficulty.
+Writing — 20 published technical articles and design documents (wording polished with AI assistance).
+Speaking — business conversation; still improving on spontaneous replies.*
