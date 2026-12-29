@@ -19,6 +19,19 @@ Based in Tokyo. I feel I can deliver the most value right at the intersection of
 
 ---
 
+### 測定結果のまとめ
+
+四つのリポジトリ（ecommerce-msa-portfolio · sql-tuning-lab · messaging-lab · ai-dev-lab）で
+測った結果を、目的 → 仮説 → 実測 → 結果の順に一か所にまとめています。
+仮説と違った点とその原因、まだ測っていないことも書いています。
+
+→ **[measurements/](measurements/README.md)**
+
+Measured results from four repositories, collected in one place (in Japanese):
+purpose → hypothesis → measurement → result. → [measurements/](measurements/README.md)
+
+---
+
 ### 公開しているもの
 
 **[ecommerce-msa-portfolio](https://github.com/ruke79/ecommerce-msa-portfolio)**
@@ -79,10 +92,13 @@ Kafka MSA 命題7件を、数値つきで残しています。
 > 気づける形にするためのラボです。気づけない障害がいちばん高くつきます。
 
 RabbitMQ の注文パイプラインを Go（producer）・Kotlin / C#（consumer）で
-実装し、Kafka との違いを実測したラボ。outbox、publisher confirm、
+実装し、障害を入れて配信を確かめたラボ。outbox、publisher confirm、
 リトライ梯子、quorum キュー、ストリーム。
 エラーが一行も出ないまま配信が止まる事象を、クライアント自身の
 接続イベントを計測して原因を特定しました。
+Kafka は別のブランチ（`kafka-demo-test`）で、レプリケーション・トランザクション・
+コミット・コンシューマーのスレッドモデルを実行して確かめています。
+RabbitMQ と Kafka の性能を並べた比較は**まだ測っていません**。
 
 **[web-security-lab](https://github.com/ruke79/web-security-lab)**
 > **「知っている」と「再現できる」は違います。** レビューで実際に止められるように、
@@ -141,12 +157,15 @@ secondary indexes, and fault injection.
 indexing (0.2ms vs 52.5ms at 20M rows).
 
 **messaging-lab**
-*   Compared RabbitMQ and Kafka performance using a Go/Kotlin/C# 
-order pipeline.
+*   Built a RabbitMQ order pipeline in Go/Kotlin/C# and verified 
+delivery under injected faults.
 *   Tested Outbox pattern, publisher confirms, retry ladders, and 
 quorum queues.
 *   Debugged a silent delivery failure by implementing 
 client-side connection event monitoring.
+*   Kafka labs live on a separate branch (replication, transactions, 
+commits, consumer threading models). A RabbitMQ-vs-Kafka performance 
+comparison is not measured yet.
 
 **web-security-lab**
 *   Implemented both attack and defense scenarios for web 
